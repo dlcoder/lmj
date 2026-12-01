@@ -26,6 +26,6 @@
     "leaflet.markercluster": "1.5.3"
   },
   "devDependencies": {
-    "playwright": "^1.65.0"
+    "playwright": "^1.65.1"
   }
 }
